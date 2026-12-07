@@ -1,0 +1,31 @@
+{
+    "name": "E-Kost",
+
+    // PHP 8.4 — wajib. composer.lock proyek ini memuat paket
+    // yang menuntut PHP >= 8.4.1, jadi 8.3 akan ditolak.
+    "image": "mcr.microsoft.com/devcontainers/php:8.4",
+
+    "features": {
+        "ghcr.io/devcontainers/features/node:1": {
+            "version": "22"
+        }
+    },
+
+    "postCreateCommand": "bash .devcontainer/siapkan.sh",
+
+    "forwardPorts": [8000, 5173],
+    "portsAttributes": {
+        "8000": { "label": "Aplikasi E-Kost" },
+        "5173": { "label": "Vite" }
+    },
+
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "bmewburn.vscode-intelephense-client",
+                "Vue.volar",
+                "bradlc.vscode-tailwindcss"
+            ]
+        }
+    }
+}
