@@ -183,7 +183,7 @@
              * Menurunkannya ke 0 membuat pramuat menutup segera setelah
              * halaman siap, dan itu yang paling cepat bagi pengguna.
              */
-            var DURASI_MINIMUM_MS = 3000;
+            var DURASI_MINIMUM_MS = 2999;
 
             var el = document.getElementById('pramuat');
 
