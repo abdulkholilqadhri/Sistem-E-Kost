@@ -15,6 +15,14 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Aplikasi diuji lewat terowongan Cloudflare yang menerima HTTPS lalu
+        // meneruskannya ke server lokal sebagai HTTP. Tanpa mempercayai proxy,
+        // setiap alamat yang dibangun Laravel memakai skema http dan diblokir
+        // peramban sebagai mixed content. Nilai '*' hanya pantas selama
+        // pengujian lewat terowongan; untuk produksi daftarnya harus dibatasi
+        // pada alamat proxy yang sebenarnya.
+        $middleware->trustProxies(at: '*');
+
         // SPA dan API berada pada domain yang sama, sehingga autentikasi
         // memakai cookie sesi, bukan token di localStorage. statefulApi()
         // memasang middleware sesi dan verifikasi CSRF untuk permintaan yang
