@@ -1,58 +1,88 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# E-Kost
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi web pencarian dan pengelolaan kos berbasis lokasi di sekitar kampus.
+Proyek Kelompok 4, mata kuliah Proyek Perangkat Lunak, Program Studi
+Informatika, Universitas Sulawesi Barat.
 
-## About Laravel
+**Aplikasi daring:** https://ekost.primerresindence.com
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Fitur
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- Pencarian kos dengan peta dan penyaring fasilitas
+- Rute dari kampus ke lokasi kos
+- Pemesanan kamar dan unggah bukti pembayaran
+- Verifikasi pembayaran oleh pemilik kos
+- Ulasan dan rating dari penyewa
+- Pengajuan menjadi pemilik kos, diverifikasi admin
+- Pengelolaan akun pengguna oleh admin
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Teknologi
 
-## Learning Laravel
+| Lapisan | Teknologi |
+|---|---|
+| Backend | Laravel 13, PHP 8.3+ |
+| Autentikasi | Laravel Sanctum (cookie sesi) |
+| Frontend | Vue 3, Vue Router, Pinia, PrimeVue 4 |
+| Gaya | Tailwind CSS 4 |
+| Peta | Leaflet, OpenStreetMap |
+| Basis data | MySQL (produksi), SQLite (pengembangan) |
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Menjalankan di komputer sendiri
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+Butuh PHP 8.3+, Composer, Node.js 22, dan Git.
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/abdulkholilqadhri/Sistem-E-Kost.git
+cd Sistem-E-Kost
+composer setup
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Buka http://localhost:8000.
 
-## Contributing
+Kalau dijalankan pada alamat selain `localhost`, tambahkan baris ini ke `.env`:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```
+SANCTUM_STATEFUL_DOMAINS=alamat-yang-dipakai:8000
+```
 
-## Code of Conduct
+Tanpa baris itu setiap permintaan dijawab `Unauthenticated.` meskipun sudah
+berhasil masuk.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Menjalankan lewat GitHub Codespaces
 
-## Security Vulnerabilities
+Tanpa memasang apa pun: tombol hijau **Code** → tab **Codespaces** →
+**Create codespace on main**. Tunggu selesai, lalu jalankan `php artisan serve`.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Pengujian
 
-## License
+```bash
+php artisan test
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## Akun demo
+
+`penyewa@ekost.test`, `pemilik@ekost.test`, `admin@ekost.test`.
+Kata sandinya tanyakan ke ketua kelompok.
+
+## Dokumentasi
+
+Dokumen pendukung ada di folder `docs/`.
+
+## Tim pengembang
+
+| Nama | NIM |
+|---|---|
+| Abdul Kholil Qadhri | D0223538 |
+| Gedry | D0223504 |
+| Aprilia Sandaratu | D0223344 |
+| Juwita | D0223339 |
+| Yusri | D0223034 |
+| Mila | D0223342 |
+| Himki | D0223346 |
+
+## Atribusi peta
+
+Data peta dari OpenStreetMap, dilisensikan di bawah
+[Open Database License](https://www.openstreetmap.org/copyright).
+Keterangan atribusi pada halaman peta tidak boleh dihapus.
