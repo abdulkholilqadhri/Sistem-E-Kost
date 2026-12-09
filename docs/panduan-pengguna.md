@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Penyusun | Mila |
-| Tanggal | 25 oktober 2026 |
+| Tanggal | 25 november 2026 |
 | Alamat aplikasi | https://ekost.primerresindence.com |
 
 Panduan ini ditujukan untuk calon penyewa yang baru pertama kali memakai
