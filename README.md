@@ -65,9 +65,19 @@ php artisan test
 `penyewa@ekost.test`, `pemilik@ekost.test`, `admin@ekost.test`.
 Kata sandinya tanyakan ke ketua kelompok.
 
+## Status proyek
+
+Aplikasi sudah diterapkan dan dapat diakses publik pada alamat di atas.
+Pengembangan modul inti selesai; dokumentasi pendukung sedang disusun.
+
 ## Dokumentasi
 
-Dokumen pendukung ada di folder `docs/`.
+| Dokumen | Berkas | Penyusun |
+|---|---|---|
+| Alur autentikasi dan peran pengguna | `docs/alur-autentikasi.md` | Gedry |
+| Halaman publik aplikasi | `docs/antarmuka.md` | Juwita |
+| Matriks keterunutan dan pengukuran NFR | `docs/keterunutan.md` | Yusri |
+| Panduan pengguna | `docs/panduan-pengguna.md` | Mila |
 
 ## Tim pengembang
 
