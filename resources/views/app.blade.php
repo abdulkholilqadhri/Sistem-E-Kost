@@ -72,7 +72,7 @@
             animation: pramuat-riak 2.2s cubic-bezier(0.22, 0.6, 0.3, 1) infinite;
         }
 
-        .pramuat-riak span:nth-child(2) { animation-delay: 0.73s; }
+        .pramuat-riak span:nth-child(2) { animation-delay: 0.70s; }
         .pramuat-riak span:nth-child(3) { animation-delay: 1.46s; }
 
         /*
