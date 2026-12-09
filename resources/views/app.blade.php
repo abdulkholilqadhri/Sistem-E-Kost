@@ -73,7 +73,7 @@
         }
 
         .pramuat-riak span:nth-child(2) { animation-delay: 0.70s; }
-        .pramuat-riak span:nth-child(3) { animation-delay: 1.46s; }
+        .pramuat-riak span:nth-child(3) { animation-delay: 1.45s; }
 
         /*
          * Logo berdiri di atas bidang putih berbentuk lingkaran.
